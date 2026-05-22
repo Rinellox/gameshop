@@ -1,0 +1,67 @@
+.profile-page {
+  padding-top: calc(var(--nav-h) + 40px);
+  padding-bottom: 80px;
+  min-height: 100vh;
+}
+
+.profile-hero {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+.profile-avatar {
+  width: 80px; height: 80px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #fff;
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 36px;
+  font-weight: 700;
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 0 30px var(--accent-glow);
+}
+
+.profile-name {
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+}
+.profile-sub { color: var(--text2); font-size: 14px; margin-top: 4px; }
+
+.profile-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.profile-stat {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.profile-stat__icon { font-size: 28px; }
+.profile-stat__val { font-family: 'Rajdhani', sans-serif; font-size: 22px; font-weight: 700; color: var(--accent2); }
+.profile-stat__label { font-size: 13px; color: var(--text2); }
+
+.profile-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 32px;
+  max-width: 320px;
+}
+.profile-action { justify-content: flex-start; }
+
+.profile-logout { color: var(--red); border-color: rgba(239,68,68,0.3); }
+.profile-logout:hover { border-color: var(--red); background: rgba(239,68,68,0.08); }
+
+@media (max-width: 600px) {
+  .profile-stats { grid-template-columns: 1fr; }
+}

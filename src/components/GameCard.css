@@ -1,0 +1,129 @@
+.game-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+  display: flex;
+  flex-direction: column;
+}
+.game-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--accent);
+  box-shadow: 0 8px 32px rgba(124,58,237,0.2);
+}
+
+.game-card__img-wrap {
+  position: relative;
+  aspect-ratio: 16/9;
+  overflow: hidden;
+}
+.game-card__img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+.game-card:hover .game-card__img { transform: scale(1.05); }
+
+.game-card__badge {
+  position: absolute;
+  top: 10px;
+  font-size: 12px;
+  font-weight: 700;
+  font-family: 'Rajdhani', sans-serif;
+  padding: 3px 10px;
+  border-radius: 6px;
+  letter-spacing: 0.5px;
+}
+.game-card__badge--sale {
+  left: 10px;
+  background: var(--green);
+  color: #000;
+}
+.game-card__badge--hot {
+  right: 42px;
+  background: rgba(245,158,11,0.15);
+  color: var(--gold);
+  border: 1px solid var(--gold);
+}
+
+.game-card__wish {
+  position: absolute;
+  top: 8px; right: 8px;
+  width: 32px; height: 32px;
+  border-radius: 50%;
+  background: rgba(0,0,0,0.6);
+  backdrop-filter: blur(4px);
+  font-size: 16px;
+  color: var(--text2);
+  display: flex; align-items: center; justify-content: center;
+  transition: all var(--transition);
+}
+.game-card__wish:hover, .game-card__wish--active {
+  color: #ef4444;
+  background: rgba(239,68,68,0.15);
+}
+
+.game-card__body {
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+}
+
+.game-card__meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.game-card__rating {
+  font-size: 12px;
+  color: var(--gold);
+  font-weight: 600;
+  font-family: 'Rajdhani', sans-serif;
+}
+
+.game-card__title {
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--text);
+}
+
+.game-card__dev {
+  font-size: 12px;
+  color: var(--text2);
+  flex: 1;
+}
+
+.game-card__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 4px;
+}
+
+.game-card__price {
+  display: flex;
+  flex-direction: column;
+}
+.game-card__price-old {
+  font-size: 11px;
+  color: var(--text2);
+  text-decoration: line-through;
+}
+.game-card__price-main {
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--accent2);
+}
+
+.game-card__cart {
+  padding: 8px 14px;
+  font-size: 13px;
+}
